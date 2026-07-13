@@ -3,7 +3,8 @@ import smtplib
 import os
 from email.mime.text import MIMEText
 
-url="https://www.jobsatamazon.co.uk/app#/jobDetail?jobId=JOB-UK-0000000489&locale=en-GB&cmpid=CGRIEU51H16"
+#url="https://www.jobsatamazon.co.uk/app#/jobDetail?jobId=JOB-UK-0000000489&locale=en-GB&cmpid=CGRIEU51H16"
+url ="https://www.jobsatamazon.co.uk/app#/jobDetail?jobId=a0Rar000002kD17EAE&locale=en-GB&query=Fulfilment%20Centre%20Warehouse%20Associate"
 
 headers={
 "User-Agent":"Mozilla/5.0"
